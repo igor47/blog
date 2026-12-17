@@ -27,6 +27,7 @@ I picked 13 episodes, about 23 hours in total: six from Lex Fridman, five from C
 They range from one person talking for an hour to a five-hour, five-person debate about Israel and Palestine.
 
 The commercial contenders were AssemblyAI (two different models), ElevenLabs, and Deepgram.
+I left out Google's Gemini Transcribe because it only labels speakers on recordings up to 15 minutes, and my shortest episodes are about an hour.
 
 On the open side, you need to assemble the system yourself out of two parts.
 One model writes down the words, and another, called a diarizer, works out who was talking when.
