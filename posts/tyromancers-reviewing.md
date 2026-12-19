@@ -26,6 +26,11 @@ You'll look at one card at a time.
 Each card is something the model thinks is a prediction: a quote from the transcript, and the model's restatement of it as a claim that could be checked later.
 You decide whether it really is one.
 
+![A pending card: the claim, the quote it came from, when it resolves, the model's suggestion, and the buttons](/images/tyromancers-reviewing/card.png)
+
+From the top: the claim as the model restated it, the quote it came from, what would settle it, a second model's suggestion, and the buttons.
+The letter is the speaker; names are filled in separately.
+
 Most of the time this takes ten or twenty seconds.
 There are keyboard shortcuts, and after the first dozen cards you'll stop reaching for the mouse.
 
@@ -84,6 +89,8 @@ The test is whether you can name something observable that would make the claim 
 So does "AI will drive tremendous growth", and so does "that problem will be worked on for a long time".
 "That company will not exist in five years" passes.
 
+![A card where the model suggests rejecting the claim as vague](/images/tyromancers-reviewing/vague.png)
+
 **Someone else's prediction.**
 "Goldman is calling for a recession" is a report.
 It becomes the speaker's own only if they sign on: "and I think that's right."
@@ -111,6 +118,11 @@ Watch for three things:
 - **Added precision.** The speaker said "soon" and the claim says "by 2027".
 - **Added strength.** The speaker said "can" and the claim says "will".
 - **Added content.** The claim includes a consequence the speaker never mentioned.
+
+![A card whose claim adds an 'eventually' clause, flagged by the model's suggestion](/images/tyromancers-reviewing/claim-drift.png)
+
+Here the checkable part is "not within a year".
+The claim also folds in a vague "eventually", and the suggestion says so: accept, but check the claim.
 
 If the claim is nearly right, you can edit it and then accept.
 If it misreads the quote badly, reject it.
