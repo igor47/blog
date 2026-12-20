@@ -28,8 +28,10 @@ You decide whether it really is one.
 
 ![A pending card: the claim, the quote it came from, when it resolves, the model's suggestion, and the buttons](/images/tyromancers-reviewing/card.png)
 
-From the top: the claim as the model restated it, the quote it came from, what would settle it, a second model's suggestion, and the buttons.
-The letter is the speaker; names are filled in separately.
+From the top: the claim as the model restated it, the quote it came from, what would settle it, a second model's suggestion, and four buttons along the bottom.
+The letter is the voice the transcript assigned to the speaker.
+Once someone has worked out who that voice is, the name appears next to it, marked "proposed" while it is still a model's guess.
+You can click it to see or fix that.
 
 Most of the time this takes ten or twenty seconds.
 There are keyboard shortcuts, and after the first dozen cards you'll stop reaching for the mouse.
@@ -42,12 +44,24 @@ You are only checking that this person made this prediction.
 
 **Did the speaker, in their own voice, say something will or won't happen, in a way that later events could prove right or wrong?**
 
-If yes, accept it.
-If no, reject it, and pick the reason from the list.
+That question has two honest answers, and the card has four buttons, because two more things come up all the time.
 
-When you are not sure, reject it or leave it.
-A real prediction that never gets published costs almost nothing.
-A wrong one that gets published makes the whole site less trustworthy.
+- **Accept** (`a`). Yes, they predicted this, and it belongs on the site.
+- **Reject** (`r`). No, by the rules this is not a prediction. Reject asks you which rule, and the little `?` beside the list shows every rule in full.
+- **Shelve** (`s`). Yes, they predicted this, but it isn't worth a reader's time: it's minor, or said in passing, or you can't tell what was meant without hearing the whole conversation.
+- **Skip** (`n`). You don't know. The card moves out of your way and waits under a "Skipped" tab.
+
+![Reject opens a list of reasons, with the rules behind the question mark](/images/tyromancers-reviewing/reject.png)
+
+The difference between Reject and Shelve matters more than it looks.
+Your answers are how I grade the models, and the models are graded on the rules, not on taste.
+"OpenAI's most likely IPO", dropped into a sentence about something else, is a prediction.
+I don't want it on anyone's page, but if I reject it I'm teaching the machine that it was wrong to notice.
+So: Reject means the model broke a rule. Shelve means the model was right and I'm being picky.
+
+Skip is not a cop-out.
+A real prediction that never gets published costs almost nothing, and a wrong one that gets published makes the whole site less trustworthy, so I would much rather you skip a card than guess.
+The cards people skip are also the ones that show me where the rules are unclear.
 
 ## Things that count
 
@@ -89,11 +103,14 @@ The test is whether you can name something observable that would make the claim 
 So does "AI will drive tremendous growth", and so does "that problem will be worked on for a long time".
 "That company will not exist in five years" passes.
 
-![A card where the model suggests rejecting the claim as vague](/images/tyromancers-reviewing/vague.png)
+![A card where the model suggests rejecting the claim as vague: nothing could show how someone 'will be remembered' in fifty years](/images/tyromancers-reviewing/vague.png)
 
 **Someone else's prediction.**
 "Goldman is calling for a recession" is a report.
 It becomes the speaker's own only if they sign on: "and I think that's right."
+A clip is different.
+When a news show plays tape of a senator making a prediction, that is the senator's own voice and the senator's own prediction, whether or not the hosts agree with it.
+Accept it; it will be credited to the person on the tape.
 
 **Jokes and banter.**
 Podcast hosts tease each other and sign off with gags.
@@ -105,7 +122,7 @@ The other six are rarer: hopes and oughts ("the Fed should cut"), general laws (
 
 People repeat themselves, especially on shows that open with a teaser clip of the best moment.
 If the same speaker makes the same claim twice in an episode, we keep the clearest one and mark the other as a duplicate of it.
-The card has a menu of the episode's other predictions for exactly this.
+Open "Duplicate of…" on the card, pick the one it repeats, and mark it.
 
 ## Does the claim match the quote?
 
@@ -119,14 +136,20 @@ Watch for three things:
 - **Added strength.** The speaker said "can" and the claim says "will".
 - **Added content.** The claim includes a consequence the speaker never mentioned.
 
-![A card whose claim adds an 'eventually' clause, flagged by the model's suggestion](/images/tyromancers-reviewing/claim-drift.png)
+![A card whose claim says more than its quote, flagged by the model's suggestion](/images/tyromancers-reviewing/claim-drift.png)
 
-Here the checkable part is "not within a year".
-The claim also folds in a vague "eventually", and the suggestion says so: accept, but check the claim.
+Here the quote is six words: "I think that is incredibly optimistic."
+The claim turns that into a firm forecast with an 18-month deadline, and the deadline was someone else's.
+The suggestion says so: unsure, check the claim.
 
-If the claim is nearly right, you can edit it and then accept.
-If it misreads the quote badly, reject it.
+If the claim is nearly right, open "Edit", fix it, and then accept.
+If it misreads the quote badly, reject it; "Claim misreads the quote" is on the list of reasons.
 You don't need to fuss over the other fields, like dates and categories, unless something is plainly wrong.
+
+One field is worth a glance: what settles it.
+A prediction with a deadline ("within six months") is settled by a date.
+One that ends when something happens ("she will be indicted") is settled by that event.
+One with neither ("prices will keep rising") is kept, but it stays off the site until there is something to check it against.
 
 ## The model's suggestion
 
@@ -161,6 +184,8 @@ Cover the answers and have a go.
 3. *"They might do a bit better than people expect."*
 4. *"That is never going to happen."* (About a tax policy the hosts had just been discussing.)
 5. *"Elon says Mars by 2030."*
+6. *"Which is one more reason they'll probably raise prices again at some point."* (An aside, in the middle of a story about something else.)
+7. *"I expect both of them to be indicted, and I think very soon."* (A cabinet secretary, in a clip the hosts play from a hearing.)
 
 Answers:
 
@@ -169,7 +194,9 @@ Answers:
 3. Reject: a bare possibility. "Might be" allows it without calling it.
 4. Accept, with care. The quote alone says nothing, so the claim has to spell out what will never happen, and you should check the turns around it to see that it got that right.
 5. Reject: someone else's prediction, unless the speaker goes on to agree.
+6. Shelve. It leans, and you could check it, so it is a prediction. Nobody will ever look it up.
+7. Accept. It's a clip, so the prediction belongs to the secretary, not to the hosts who played it.
 
-The full rules are longer than this, and they're on the review page if you want to look something up.
+The full rules are longer than this, and they're behind the `?` on every card if you want to look something up.
 You won't need most of them.
-When a card makes you stop and think for more than half a minute, that is information too: skip it, and tell me about it afterwards.
+When a card makes you stop and think for more than half a minute, that is information too: press Skip, and tell me about it afterwards.
